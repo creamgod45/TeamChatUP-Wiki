@@ -1,1 +1,0 @@
-# TeamChatUP-Wiki
