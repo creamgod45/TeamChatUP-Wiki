@@ -2,21 +2,12 @@
 title: 首頁
 description: 歡迎加入
 published: true
-date: 2026-04-04T23:17:59.900Z
+date: 2026-04-04T23:18:10.137Z
 tags: index, home, 首頁
 editor: markdown
 dateCreated: 2026-04-04T22:32:04.105Z
 ---
 
----
-title: 首頁-歡迎頁面
-description: 歡迎頁面
-published: true
-date: 2026-04-03T16:28:00.880Z
-tags: home, index, first, welcome
-editor: markdown
-dateCreated: 2026-04-03T14:15:33.035Z
----
 
 # **🚀 歡迎使用 TeamChatUP**
 
